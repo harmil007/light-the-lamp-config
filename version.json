@@ -1,11 +1,11 @@
 {
-  "minRequiredVersion": "1.4.15",
+  "minRequiredVersion": "1.5.2",
   "title": "🎉 New Update Available!",
-  "message": "🎉 Added New theme. 🚀 New levels. Update to the latest version and continue your journey.",
+  "message": "🎉 Added New theme. 🚀 New UI and levels. Update to the latest version and continue your journey.",
   "adsEnabled": {
-    "banner": true,
-    "interstitial": true,
-    "rewarded": true
+    "banner": false,
+    "interstitial": false,
+    "rewarded": false
   },
   "interstitial": {
     "levelsBetweenAds": 4,
