@@ -1,20 +1,20 @@
 {
-  "minRequiredVersion": "1.5.2",
+  "minRequiredVersion": "1.7.0",
   "title": "🎉 New Update Available!",
-  "message": "🎉 Added New theme. 🚀 New UI and levels. Update to the latest version and continue your journey.",
+  "message": "🎉 Added New challanges. 🚀 New theme and Coin system. Update to the latest version and continue your journey.",
   "adsEnabled": {
     "banner": true,
     "interstitial": true,
     "rewarded": true
   },
   "interstitial": {
-    "levelsBetweenAds": 4,
-    "minimumCooldownSeconds": 100
+    "levelsBetweenAds": 3,
+    "minimumCooldownSeconds": 90
   },
   "rewarded": {
     "dailyLimit": 15
   },
-  "internetRequired": false,
+  "internetRequired": true,
   "storeUrls": {
     "android": "https://play.google.com/store/apps/details?id=com.ocensoft.lightthelamp",
     "ios": "https://apps.apple.com/app/id6503901614"
